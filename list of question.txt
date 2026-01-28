@@ -1,0 +1,23 @@
+Q1. List all messages stored in the database.
+
+Q2. Show all unique phone numbers that appear in the message records.
+
+Q3. List the most recent messages.
+
+Q4. Show all unread messages.
+
+Q5. Retrieve all messages exchanged with a specific phone number starting with +1.
+
+Q6. Show all messages containing possible OTP or verification patterns.
+
+Q7. Group all messages by thread, count messages per thread, and list their phone number.
+
+Q8. List all MMS records or entries missing or lacking a body field.
+
+Q9. Find all messages exchanged on 29 January 2020.
+
+Q10. Identify periods of unusually high messaging activity and list associated phone numbers.
+
+Q11. Identify message entries with structurally inconsistent fields (missing timestamps, invalid thread identifiers, mismatched metadata).
+
+Q12. Detect structurally anomalous message records with schema-level inconsistencies (null timestamps, negative IDs, mismatched relations).
